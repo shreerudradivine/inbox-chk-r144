@@ -1,0 +1,12 @@
+META leg=0 n=10 total=10 ip=172.212.205.234 start=05:34:00Z
+RES {"i": 0, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"lababy\u00c3\u00a78\"', 7, 9, 'ordinal not in range(128)')", "d": 3.06}
+RES {"i": 1, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"lavig\u00c3\u00b1a8\"', 6, 8, 'ordinal not in range(128)')", "d": 2.58}
+RES {"i": 2, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"dio\u00c3\u00a8morto5\"', 4, 6, 'ordinal not in range(128)')", "d": 2.84}
+RES {"i": 3, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"d\u00c3\u00bc\u00c5\\x9flerim5\"', 2, 6, 'ordinal not in range(128)')", "d": 2.9}
+RES {"i": 4, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"d\u00c3\u00b6nertier5\"', 2, 4, 'ordinal not in range(128)')", "d": 2.19}
+RES {"i": 5, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"d\u00c3\u00b6nerkind5\"', 2, 4, 'ordinal not in range(128)')", "d": 2.53}
+RES {"i": 6, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"disney12\u00c2\u00a35\"', 9, 11, 'ordinal not in range(128)')", "d": 2.51}
+RES {"i": 7, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"dise\u00c3\u00b1o_025\"', 5, 7, 'ordinal not in range(128)')", "d": 2.26}
+RES {"i": 8, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"dise\u00c3\u00b1ador5\"', 5, 7, 'ordinal not in range(128)')", "d": 2.47}
+RES {"i": 9, "s": "ERR", "e": "UnicodeEncodeError('ascii', '\"l1anne\u00c2\u00ac8\"', 7, 9, 'ordinal not in range(128)')", "d": 2.58}
+DONE leg=0 n=10 el=26.1 at=05:34:26Z
